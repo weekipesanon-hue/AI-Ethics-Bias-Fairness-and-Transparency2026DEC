@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Detailed explanations of AI bias, fairness, and transparency with real cases.">
+  <title>Main Content | AI Ethics: Bias, Fairness, and Transparency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;1,900&family=Archivo+Narrow:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="top">
+    <span class="dot" aria-hidden="true"></span>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="content.html" aria-current="page">Main Content</a>
+      <a href="resources.html">Additional Information</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero small">
+      <h1>Main Content</h1>
+      <p class="sub">What bias, fairness, and transparency mean, with real examples.</p>
+    </section>
+
+    <section id="bias" class="block" aria-labelledby="h-bias">
+      <h2 id="h-bias">Bias: when the data leans</h2>
+      <div class="panel">
+        <p>AI bias happens when a system produces results that are systematically unfair to certain people. It usually starts with the data and choices behind the model, not with the computer &ldquo;wanting&rdquo; to be unfair.</p>
+        <h3>Common sources of bias</h3>
+        <ul>
+          <li><strong>Data bias:</strong> some groups are missing or under-represented in the training data.</li>
+          <li><strong>Label bias:</strong> past human decisions used as the &ldquo;right answer&rdquo; were already unfair.</li>
+          <li><strong>Design bias:</strong> the goal or metric chosen by developers favors one outcome over others.</li>
+        </ul>
+        <figure>
+          <img src="images/bias-flow.svg" alt="Diagram of a loop: past data trains an AI model, the model makes decisions, and the decisions become new data.">
+          <figcaption>Figure 1. How bias can repeat itself. Illustration created by the group.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="fairness" class="block" aria-labelledby="h-fair">
+      <h2 id="h-fair">Fairness: who gets a good outcome</h2>
+      <div class="panel">
+        <p>Fairness means similar people are treated similarly and that no group bears most of the mistakes. Researchers have defined fairness in several ways, and these definitions can conflict, so teams must choose one and explain why.</p>
+        <ul>
+          <li><strong>Equal opportunity:</strong> qualified people have the same chance of a positive result in every group.</li>
+          <li><strong>Equal error rates:</strong> wrong decisions are spread evenly instead of landing on one group.</li>
+          <li><strong>Human oversight:</strong> for high-stakes decisions, a person can review and overrule the model.</li>
+        </ul>
+        <figure>
+          <img src="images/error-rates.svg" alt="Bar chart with sample data: 12 percent of Group A and 28 percent of Group B are wrongly flagged as high risk.">
+          <figcaption>Figure 2. Sample data showing unequal error rates. Illustration created by the group.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="transparency" class="block" aria-labelledby="h-trans">
+      <h2 id="h-trans">Transparency: showing how it decides</h2>
+      <div class="panel">
+        <p>Transparency means people affected by an AI decision can learn that AI was used, what information it relied on, and how to question the result. Without it, bias and unfairness stay hidden.</p>
+        <ul>
+          <li><strong>Explainability:</strong> the system can give reasons in plain language.</li>
+          <li><strong>Documentation:</strong> data sources, limits, and test results are written down, for example in a &ldquo;model card&rdquo; (Mitchell et al., 2019).</li>
+          <li><strong>Accountability:</strong> a named team is responsible when something goes wrong.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="compare" class="block" aria-labelledby="h-comp">
+      <h2 id="h-comp">At a glance</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Comparison of the three ideas</caption>
+          <thead><tr><th scope="col">Idea</th><th scope="col">In simple words</th><th scope="col">Question to ask</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Bias</th><td>An unfair pattern inside the system</td><td>Whose data is missing or mislabeled?</td></tr>
+            <tr><th scope="row">Fairness</th><td>Equal treatment and equal burden of errors</td><td>Do results differ between groups?</td></tr>
+            <tr><th scope="row">Transparency</th><td>Openness about how decisions are made</td><td>Can someone explain and challenge this result?</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="cases" class="block" aria-labelledby="h-cases">
+      <h2 id="h-cases">Real cases</h2>
+      <div class="cards">
+        <article class="card c1">
+          <h3>Risk scores in courts</h3>
+          <p>A 2016 ProPublica investigation of the COMPAS tool found Black defendants were more likely than white defendants to be wrongly labeled high risk (Angwin et al., 2016).</p>
+        </article>
+        <article class="card c2">
+          <h3>A hiring tool that learned the wrong lesson</h3>
+          <p>Amazon reportedly dropped an experimental r&eacute;sum&eacute; screener that downgraded r&eacute;sum&eacute;s mentioning women, because it learned from past hires (Dastin, 2018).</p>
+        </article>
+        <article class="card c3">
+          <h3>Faces the system could not read</h3>
+          <p>The Gender Shades study found commercial face-analysis tools made far more errors on darker-skinned women than on lighter-skinned men (Buolamwini &amp; Gebru, 2018).</p>
+        </article>
+      </div>
+      <p class="next">Next: read the <a href="resources.html">Additional Information</a> page for best practices and the full reference list.</p>
+      <a class="btn" href="resources.html">Go to Additional Information</a>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>IT 111 Final Project:</strong> AI Ethics: Bias, Fairness, and Transparency</p>
+    <p>Group members: [UISTEIN KYRULL PESANON], [GIVERIEL SHYNA MHIRO BALURO], [JOSEPH C. SOLIVA] &bull; BSIT 1-D, Davao del Norte State College</p>
+  </footer>
+</body>
+</html>
